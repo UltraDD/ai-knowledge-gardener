@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Knowledge Gardener"
+  short_description: "Keep Markdown workspaces agent-readable."
+  default_prompt: "Use this skill to navigate, bootstrap, maintain, validate, and clean up a Markdown-heavy workspace without recursive scanning."
