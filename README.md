@@ -49,7 +49,7 @@ The target user is someone whose repository, documentation folder, Obsidian vaul
 | Prepare the contest submission | `README.md` | `marketplaces/trae-post-draft.md`, `SKILL.md` | Personal workspace skill files |
 | Edit the public skill | `SKILL.md` | Relevant reference file | All examples recursively |
 | Test the validator | `SKILL.md` | `examples/minimal-workspace/` | Real private workspaces |
-| Repackage for TRAE SOLO | `README.md` | `DISTRIBUTION.md` if added later | Active `.cursor/skills/` |
+| Repackage for TRAE SOLO | `README.md` | `DISTRIBUTION.md` if added later | Active `.agents/skills/` |
 
 ## Attribution
 
